@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<launch>
+    <node name="axis_roi_calculation" pkg="axis_roi_calculation" exec="axis_roi_calculation">
+        <param from="$(find-pkg-share axis_roi_calculation)/params/params.yaml" />
+    </node>
+</launch>

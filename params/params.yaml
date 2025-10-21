@@ -1,0 +1,34 @@
+/**:
+  ros__parameters:
+    axis_roi_calculation:
+      input_img_topic_name : /image_raw/compressed
+      output_img_topic_name : /contrast_image_raw/compressed
+      input_frame_rate : 25.0
+
+      # contrast correction
+      img_correction_type : 1   # 0: no correction, 1: alpha-beta correction, 2: gamma correction
+      alpha : 1.5
+      beta : -30.0
+      gamma : 0.6
+
+      # add sharpness
+      use_sharpness : true
+      gaussian_blur_sigma : 3.0
+      sharpness_intensity : 3.0
+
+      # corner detection
+      feature_aggregation_blocksize : 2
+      gradient_detail : 3
+      harris_coefficient : 0.045
+      corners_threshold : 60
+      corners_dilation_size : 1
+
+      # post corner detection noise filter
+      use_corners_noise_filter : false
+      noise_filter_sigma : 1.0
+
+      # corner density calculation for QR code candidates
+      grid_size_pixels : 15
+      candidate_corner_density_threshold : 0.25
+      candidate_corner_count_threshold : 10
+      merge_regions_threshold : 0.05
